@@ -16,7 +16,8 @@
    ],
    "unmatched": [
     "Shipping  $13.95"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543952",
@@ -36,7 +37,8 @@
     "Discount 20%  -$36.99",
     "Payment  -$147.96",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543953",
@@ -58,7 +60,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561543950",
@@ -136,7 +139,8 @@
    ],
    "unmatched": [
     "10.  HAT 7  MEDIA ROOM CHARCOAL/BLACK PATCH TRUCKER  1  $1.00  $1.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543949",
@@ -164,7 +168,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561543954",
@@ -210,7 +215,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561543955",
@@ -241,7 +247,8 @@
    "unmatched": [
     "Payment  -$184.85",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543956",
@@ -261,7 +268,8 @@
     "Shipping  $13.95",
     "Payment  -$58.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543959",
@@ -279,7 +287,8 @@
    ],
    "unmatched": [
     "Shipping  $55.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543958",
@@ -315,7 +324,8 @@
    ],
    "unmatched": [
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543960",
@@ -341,7 +351,8 @@
     "Shipping  $13.95",
     "Payment  -$46.80",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543961",
@@ -361,7 +372,8 @@
     "Shipping  $13.95",
     "Payment  -$58.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543946",
@@ -434,7 +446,8 @@
    "unmatched": [
     "Payment  -$26.00",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543966",
@@ -455,7 +468,8 @@
     "Shipping  $9.00",
     "Payment  -$101.76",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543967",
@@ -476,7 +490,8 @@
     "Shipping  $14.00",
     "Payment  -$161.96",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360297",
@@ -504,7 +519,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561543962",
@@ -522,7 +538,8 @@
    ],
    "unmatched": [
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543970",
@@ -553,7 +570,8 @@
    "unmatched": [
     "Payment  -$211.85",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543971",
@@ -573,7 +591,8 @@
     "Shipping  $13.95",
     "Payment  -$129.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543972",
@@ -599,7 +618,8 @@
     "Shipping  $13.95",
     "Payment  -$51.85",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543973",
@@ -624,7 +644,8 @@
    "unmatched": [
     "Payment  -$273.80",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543964",
@@ -819,7 +840,8 @@
     "Shipping  $240.00",
     "Payment  -$56.00",
     "Balance due  $240.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543974",
@@ -863,7 +885,8 @@
     "Shipping  $16.00",
     "Payment  -$491.20",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543976",
@@ -881,7 +904,8 @@
    ],
    "unmatched": [
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543982",
@@ -901,7 +925,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment  -$70.08",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543977",
@@ -921,7 +946,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment  -$24.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543975",
@@ -941,7 +967,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment  -$24.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543981",
@@ -972,7 +999,8 @@
    "unmatched": [
     "Payment  -$242.85",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543979",
@@ -992,7 +1020,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment  -$24.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543980",
@@ -1012,7 +1041,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment  -$58.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543978",
@@ -1032,7 +1062,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment  -$58.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360326",
@@ -1058,7 +1089,8 @@
     "Shipping  $17.00",
     "Payment  -$692.97",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360325",
@@ -1120,7 +1152,8 @@
     "Shipping  $23.00",
     "Payment  -$633.20",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543985",
@@ -1146,7 +1179,8 @@
     "Shipping  $87.41",
     "Payment  -$465.31",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543986",
@@ -1177,7 +1211,8 @@
    "unmatched": [
     "Discount 20%  -$141.77",
     "Shipping  $22.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360324",
@@ -1246,7 +1281,8 @@
     "Shipping  $25.00",
     "Payment  -$868.85",
     "View and pay  Balance due  $25.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543984",
@@ -1297,7 +1333,8 @@
     "Shipping  $15.00",
     "Payment  -$424.80",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360323",
@@ -1393,7 +1430,8 @@
    ],
    "unmatched": [
     "Shipping  $25.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543983",
@@ -1411,7 +1449,8 @@
    ],
    "unmatched": [
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543987",
@@ -1431,7 +1470,8 @@
     "Shipping  $13.95",
     "Payment  -$58.95",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543957",
@@ -1453,7 +1493,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561543988",
@@ -1502,7 +1543,8 @@
    "unmatched": [
     "Payment  -$290.80",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543990",
@@ -1522,7 +1564,8 @@
     "Shipping  $13.95",
     "Payment  -$25.88",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543991",
@@ -1559,7 +1602,8 @@
    "unmatched": [
     "Payment  -$351.80",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543992",
@@ -1579,7 +1623,8 @@
     "Shipping  $13.95",
     "Payment  -$24.90",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543989",
@@ -1599,7 +1644,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment  -$118.97",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360327",
@@ -1635,7 +1681,8 @@
    ],
    "unmatched": [
     "5.  SHIPPING  SHIPPING CHARGES  1  $12.95  $12.95"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360328",
@@ -1653,7 +1700,8 @@
    ],
    "unmatched": [
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360329",
@@ -1735,7 +1783,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561543993",
@@ -1756,7 +1805,8 @@
     "3.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Payment: -$161.58",
     "Balance due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543994",
@@ -1799,7 +1849,8 @@
    "unmatched": [
     "Amount Received: $367.75",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543995",
@@ -1819,7 +1870,8 @@
     "Shipping: $13.95",
     "Amount Received: $50.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543996",
@@ -1832,7 +1884,8 @@
     "Shipping: $12.95",
     "Amount Received: $57.04",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360335",
@@ -2088,7 +2141,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "1360330",
@@ -2114,7 +2168,8 @@
     "Shipping  $15.00",
     "Payment  -$422.66",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360331",
@@ -2149,7 +2204,8 @@
     "Shipping  $16.78",
     "Payment  -$2,744.43",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360332",
@@ -2182,7 +2238,8 @@
     "Shipping  $15.00",
     "Payment  -$66.08",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360333",
@@ -2233,7 +2290,8 @@
     "Shipping  $15.00",
     "Payment  -$321.96",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360334",
@@ -2254,7 +2312,8 @@
     "Shipping  $14.00",
     "Payment  -$69.02",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360336",
@@ -2279,7 +2338,8 @@
    "unmatched": [
     "Discount 20%  -$23.19",
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360337",
@@ -2298,7 +2358,8 @@
    "unmatched": [
     "Discount 20%  -$105.99",
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360338",
@@ -2310,7 +2371,8 @@
    "unmatched": [
     "1.  8-32 SET SCREW / SIGHT  3 sets 8-32 set screws & brass washers  1  $5.00  $5.00",
     "Shipping  $5.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543998",
@@ -2330,7 +2392,8 @@
     "Shipping: $13.95",
     "Amount Received: $23.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543999",
@@ -2356,7 +2419,8 @@
     "Shipping: $13.95",
     "Amount Received: $150.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544000",
@@ -2382,7 +2446,8 @@
     "Shipping: $13.95",
     "Amount Received: $25.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360339",
@@ -2395,7 +2460,8 @@
     "1.  Other Product  REAR RISER MOUNT PIECE  2  $20.00  $40.00",
     "2.  Other Product  FRONT SIDE BAR MOUNT PIECE (piece  1  $25.00  $25.00",
     "Shipping  $16.07"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544001",
@@ -2422,7 +2488,8 @@
     "Shipping  $15.00",
     "Payment  -$166.88",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544002",
@@ -2453,7 +2520,8 @@
    "unmatched": [
     "Amount Received: $204.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544003",
@@ -2479,7 +2547,8 @@
     "Shipping  $15.00",
     "Payment  -$805.12",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360340",
@@ -2519,7 +2588,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561544004",
@@ -2563,7 +2633,8 @@
     "Shipping: $103.99",
     "Amount Received: $985.74",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544005",
@@ -2583,7 +2654,8 @@
     "Shipping: $13.95",
     "Amount Received: $139.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544006",
@@ -2609,7 +2681,8 @@
     "Shipping: $13.95",
     "Amount Received: $112.27",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544007",
@@ -2635,7 +2708,8 @@
     "Shipping: $13.95",
     "Amount Received: $61.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544008",
@@ -2666,7 +2740,8 @@
    "unmatched": [
     "Amount Received: $219.00",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544009",
@@ -2716,7 +2791,8 @@
     "Shipping: $13.95",
     "Amount Received: $156.65",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360343",
@@ -2750,7 +2826,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "1360341",
@@ -2898,7 +2975,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561544011",
@@ -2920,7 +2998,8 @@
     "3.  Other Product  OUTDOOOR SHIRT XL  1  $25.00  $25.00",
     "Discount 20%  -$23.19",
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544012",
@@ -2978,7 +3057,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "1360345",
@@ -2997,7 +3077,8 @@
    "unmatched": [
     "1.  4167  5.1.2  MEDUSA MAX PRO DROP AWAY  2  $111.00  $222.00",
     "Shipping  $6.40"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360346",
@@ -3016,7 +3097,8 @@
    "unmatched": [
     "Discount 20%  -$105.99",
     "Shipping  $14.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360347",
@@ -3040,7 +3122,8 @@
    ],
    "unmatched": [
     "Shipping  $6.40"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360348",
@@ -3083,7 +3166,8 @@
    "unmatched": [
     "Discount 20%  -$65.55",
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544013",
@@ -3103,7 +3187,8 @@
     "Shipping: $13.95",
     "Amount Received: $24.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561543939",
@@ -3165,7 +3250,8 @@
     "1.  HAT 3  MEDIA ROOM  HAT - OLIVE/BLACK - PATCH TRUCKER  1  $0.00",
     "2.  SHIRT 5  MEDIA ROOM  T-SHIRT -green - MEDIUM  1  $0.00",
     "Shipping  $55.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544015",
@@ -3179,7 +3265,8 @@
     "Shipping  $14.00",
     "Payment  -$59.00",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360342",
@@ -3227,7 +3314,8 @@
    ],
    "unmatched": [
     "Shipping  $33.26"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544017",
@@ -3253,7 +3341,8 @@
     "2.  HAT 6  MEDIA ROOM  BLACKED OUT - TRUCKER STYLE  1  $20.00  $20.00",
     "Discount 50%  -$519.95",
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "PO1375389",
@@ -3377,7 +3466,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561544016",
@@ -3476,7 +3566,8 @@
     "Shipping  $25.00",
     "Payment  -$716.80",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544018",
@@ -3602,7 +3693,8 @@
    ],
    "unmatched": [
     "4277: invoice ships 12 of 24 ordered - remainder discontinued, will not ship"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544019",
@@ -3672,7 +3764,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561544026",
@@ -3704,7 +3797,8 @@
     "Shipping: $13.95",
     "Amount Received: $31.80",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544025",
@@ -3724,7 +3818,8 @@
     "Shipping: $13.95",
     "Amount Received: $58.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544024",
@@ -3750,7 +3845,8 @@
     "Shipping: $13.95",
     "Amount Received: $56.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544021",
@@ -3770,7 +3866,8 @@
     "2.  SHIPPING  SHIPPING CHARGES  1  $13.95  $13.95",
     "Amount Received: $27.20",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544020",
@@ -3790,7 +3887,8 @@
     "Shipping: $13.95",
     "Amount Received: $24.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544027",
@@ -3824,7 +3922,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561544028",
@@ -3844,7 +3943,8 @@
     "Shipping  $7.00",
     "Payment  -$76.60",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544029",
@@ -3875,7 +3975,8 @@
    "unmatched": [
     "Amount Received: $242.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544030",
@@ -3895,7 +3996,8 @@
     "Shipping: $13.95",
     "Amount Received: $38.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544031",
@@ -3920,7 +4022,8 @@
    "unmatched": [
     "Amount Received: $189.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544032",
@@ -3940,7 +4043,8 @@
     "Shipping: $13.95",
     "Amount Received: $19.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544033",
@@ -3960,7 +4064,8 @@
     "Shipping: $13.95",
     "Amount Received: $50.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544034",
@@ -3986,7 +4091,8 @@
     "Shipping: $13.95",
     "Amount Received: $45.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544035",
@@ -4006,7 +4112,8 @@
     "Shipping: $13.95",
     "Amount Received: $97.95",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360349",
@@ -4130,7 +4237,8 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [],
+   "done": true
   },
   {
    "invoice": "SS-561544036",
@@ -4150,7 +4258,8 @@
     "Shipping: $13.95",
     "Amount Received: $139.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544037",
@@ -4176,7 +4285,8 @@
     "Shipping: $13.95",
     "Amount Received: $35.85",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544038",
@@ -4196,7 +4306,8 @@
     "Shipping: $13.95",
     "Amount Received: $62.27",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544039",
@@ -4234,7 +4345,8 @@
     "2.  H010G  PINS FOR H SCOPE .010 GREEN  1  $24.95  $24.95",
     "Amount Received: $804.75",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544040",
@@ -4277,7 +4389,8 @@
    "unmatched": [
     "Amount Received: $415.98",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360350",
@@ -4302,7 +4415,8 @@
    "unmatched": [
     "1.  SHIRT18  SHIRT18  T-SHIRT - OUTDOOR STYLE -  1  $17.50  $17.50",
     "Shipping  $9.55"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544042",
@@ -4321,7 +4435,8 @@
    "unmatched": [
     "Discount 20%  -$105.99",
     "Shipping  $14.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544043",
@@ -4342,7 +4457,8 @@
     "Shipping  $13.00",
     "Payment  -$113.76",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544044",
@@ -4362,7 +4478,8 @@
     "Shipping: $13.95",
     "Amount Received: $129.90",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544045",
@@ -4382,7 +4499,8 @@
     "Shipping: $13.95",
     "Amount Received: $43.80",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "SS-561544046",
@@ -4408,7 +4526,8 @@
     "Shipping: $13.95",
     "Amount Received: $113.56",
     "Balance Due: $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360351",
@@ -4439,7 +4558,8 @@
    "unmatched": [
     "Discount 20%  -$83.97",
     "Shipping  $15.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360352",
@@ -4463,7 +4583,8 @@
    ],
    "unmatched": [
     "Shipping  $30.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360354",
@@ -4490,7 +4611,8 @@
     "Shipping  $15.00",
     "Payment  -$221.32",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360353",
@@ -4544,7 +4666,8 @@
    ],
    "unmatched": [
     "Shipping  $18.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360356",
@@ -4593,7 +4716,8 @@
    "unmatched": [
     "7.  HAT 3  MEDIA ROOM  HAT - OLIVE/BLACK - PATCH TRUCKER  1  $17.50  $17.50",
     "Shipping  $105.00"
-   ]
+   ],
+   "done": true
   },
   {
    "invoice": "1360357",
@@ -4725,8 +4849,9 @@
     "Shipping  $14.00",
     "Payment  -$396.46",
     "Balance due  $0.00"
-   ]
+   ],
+   "done": true
   }
  ],
- "updated": "2026-12-02T14:37:18"
+ "updated": "2026-12-02T15:00:29"
 }
