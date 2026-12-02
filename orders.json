@@ -4007,7 +4007,706 @@
     "Amount Received: $97.95",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360349",
+   "customer": "LANCASTER ARCHERY SUPPLY, 21",
+   "date": "11/30/2026",
+   "added": "2026-11-30T10:12:19",
+   "source": "1360349.pdf",
+   "items": [
+    {
+     "part": "4402BL",
+     "desc": "10 inch Ultimate stabilizer",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "35KITL",
+     "desc": "2020 35mm scope, left-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "35KITR",
+     "desc": "2020 35mm scope, right-hand",
+     "qty": 10,
+     "check": false
+    },
+    {
+     "part": "3510",
+     "desc": ".010 pin for 2020 scope",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "35SS",
+     "desc": "Short shade for 35mm scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4261",
+     "desc": "Front mount, 0 degree",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "3029",
+     "desc": "30mm .029 pin",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "4279",
+     "desc": "1 oz tungsten weight",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "6200RH",
+     "desc": "Quiver spacer, right-hand",
+     "qty": 30,
+     "check": false
+    },
+    {
+     "part": "40KITL",
+     "desc": "40mm scope, left-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40LS",
+     "desc": "40mm long shade",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40H19",
+     "desc": "H hunting scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "5130 ORANGE",
+     "desc": "30mm peep insert, Orange",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "5135 ORANGE",
+     "desc": "35mm peep insert, Orange",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "6020",
+     "desc": "Sight level",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "4256",
+     "desc": "Barkbuster side mount with quick disconnect",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "4272",
+     "desc": "10 oz stack weight, black",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "6002-L-BLACK",
+     "desc": "Left-hand V2 sight",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 24,
+     "check": false
+    }
+   ],
+   "unmatched": []
+  },
+  {
+   "invoice": "SS-561544036",
+   "customer": "Carl McCall",
+   "date": "11/27/2026",
+   "added": "2026-11-30T10:17:54",
+   "source": "SS-561544036.pdf",
+   "items": [
+    {
+     "part": "4267",
+     "desc": "Rear V-bar mount",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $139.90",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544037",
+   "customer": "shane blackmer",
+   "date": "11/28/2026",
+   "added": "2026-11-30T10:21:27",
+   "source": "SS-561544037.pdf",
+   "items": [
+    {
+     "part": "4269",
+     "desc": "Locking leg",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4297",
+     "desc": "Barrel nuts",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $35.85",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544038",
+   "customer": "Seth Caby",
+   "date": "11/28/2026",
+   "added": "2026-11-30T10:25:38",
+   "source": "SS-561544038.pdf",
+   "items": [
+    {
+     "part": "6200RH",
+     "desc": "Quiver spacer, right-hand",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $62.27",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544039",
+   "customer": "Shannon Foote",
+   "date": "11/29/2026",
+   "added": "2026-11-30T10:31:30",
+   "source": "SS-561544039.pdf",
+   "items": [
+    {
+     "part": "40HV",
+     "desc": "40mm high-vis filter kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "40LIGHT",
+     "desc": "40mm light shade",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "7003R",
+     "desc": "Right-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH40MM6X",
+     "desc": "6X 40mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "2.  H010G  PINS FOR H SCOPE .010 GREEN  1  $24.95  $24.95",
+    "Amount Received: $804.75",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544040",
+   "customer": "Brian King",
+   "date": "11/29/2026",
+   "added": "2026-11-30T10:36:17",
+   "source": "SS-561544040.pdf",
+   "items": [
+    {
+     "part": "4202",
+     "desc": "Ultimate quick disconnect, 10 degree",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4297",
+     "desc": "Barrel nuts",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4272",
+     "desc": "10 oz stack weight, black",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4362",
+     "desc": "FAX 10\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4364",
+     "desc": "FAX 15\" stabilizer",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Amount Received: $415.98",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "1360350",
+   "customer": "Adriana Adamson, 23 Young Cres,",
+   "date": "11/30/2026",
+   "added": "2026-11-30T13:05:39",
+   "source": "1360350.pdf",
+   "items": [
+    {
+     "part": "4019",
+     "desc": "40mm .019 pin",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6030",
+     "desc": "Clamp knob",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "1.  SHIRT18  SHIRT18  T-SHIRT - OUTDOOR STYLE -  1  $17.50  $17.50",
+    "Shipping  $9.55"
+   ]
+  },
+  {
+   "invoice": "SS-561544042",
+   "customer": "Charles Andy Hunnell",
+   "date": "11/30/2026",
+   "added": "2026-11-30T13:18:15",
+   "source": "SS-561544042.pdf",
+   "items": [
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$105.99",
+    "Shipping  $14.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544043",
+   "customer": "Bobby Tanner",
+   "date": "11/30/2026",
+   "added": "2026-11-30T15:31:31",
+   "source": "SS-561544043.pdf",
+   "items": [
+    {
+     "part": "4280",
+     "desc": "Triad mount",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$25.19",
+    "Shipping  $13.00",
+    "Payment  -$113.76",
+    "Balance due  $0.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544044",
+   "customer": "David Bouska",
+   "date": "11/30/2026",
+   "added": "2026-12-01T11:09:57",
+   "source": "SS-561544044.pdf",
+   "items": [
+    {
+     "part": "4261",
+     "desc": "Front mount, 0 degree",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $129.90",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544045",
+   "customer": "anthony Marquez",
+   "date": "11/30/2026",
+   "added": "2026-12-01T11:13:21",
+   "source": "SS-561544045.pdf",
+   "items": [
+    {
+     "part": "6011",
+     "desc": "Pin lock clamp only",
+     "qty": 3,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $43.80",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "SS-561544046",
+   "customer": "Chevy Bailey",
+   "date": "11/30/2026",
+   "added": "2026-12-01T11:16:56",
+   "source": "SS-561544046.pdf",
+   "items": [
+    {
+     "part": "4362",
+     "desc": "FAX 10\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4364",
+     "desc": "FAX 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $113.56",
+    "Balance Due: $0.00"
+   ]
+  },
+  {
+   "invoice": "1360351",
+   "customer": "Laney Bisbee, 11995 Sir Galahad Drive,",
+   "date": "12/01/2026",
+   "added": "2026-12-01T11:51:31",
+   "source": "1360351.pdf",
+   "items": [
+    {
+     "part": "365GH30MM5X",
+     "desc": "5X 30mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH30MM6X",
+     "desc": "6X 30mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH35MM5X",
+     "desc": "5X 35mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$83.97",
+    "Shipping  $15.00"
+   ]
+  },
+  {
+   "invoice": "1360352",
+   "customer": "ROBERTO CAROSATI",
+   "date": "12/01/2026",
+   "added": "2026-12-01T13:38:37",
+   "source": "1360352.pdf",
+   "items": [
+    {
+     "part": "30THKLB",
+     "desc": "30mm thick lens base",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5130 YELLOW",
+     "desc": "30mm peep insert, Yellow",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $30.00"
+   ]
+  },
+  {
+   "invoice": "1360354",
+   "customer": "Dylan Barran",
+   "date": "12/01/2026",
+   "added": "2026-12-01T14:37:16",
+   "source": "1360354.pdf",
+   "items": [
+    {
+     "part": "4352",
+     "desc": "XCH 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4354",
+     "desc": "XCH 28\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$51.58",
+    "Shipping  $15.00",
+    "Payment  -$221.32",
+    "Balance due  $0.00"
+   ]
+  },
+  {
+   "invoice": "1360353",
+   "customer": "SOCIAL CIRCLE ACE",
+   "date": "12/01/2026",
+   "added": "2026-12-01T14:39:58",
+   "source": "1360353.pdf",
+   "items": [
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 6,
+     "check": false
+    },
+    {
+     "part": "4261",
+     "desc": "Front mount, 0 degree",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4265",
+     "desc": "Front mount, 10 degree down",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4010",
+     "desc": "40mm .010 pin",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "RR40",
+     "desc": "40mm reducer ring",
+     "qty": 3,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $18.00"
+   ]
+  },
+  {
+   "invoice": "1360356",
+   "customer": "Daniel Morgan, 13 Renehan Place,",
+   "date": "12/02/2026",
+   "added": "2026-12-02T12:10:27",
+   "source": "1360356.pdf",
+   "items": [
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6030",
+     "desc": "Clamp knob",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6020",
+     "desc": "Sight level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6015",
+     "desc": "String level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6060BLK",
+     "desc": "Black sight tape cover",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "7.  HAT 3  MEDIA ROOM  HAT - OLIVE/BLACK - PATCH TRUCKER  1  $17.50  $17.50",
+    "Shipping  $105.00"
+   ]
+  },
+  {
+   "invoice": "1360357",
+   "customer": "SSA Archery",
+   "date": "12/02/2026",
+   "added": "2026-12-02T14:04:23",
+   "source": "1360357.pdf",
+   "items": [
+    {
+     "part": "2001BLUE",
+     "desc": "Schlite sight light, blue LED",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "2002VIOLET",
+     "desc": "Schlite sight light, violet LED",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "2010",
+     "desc": "Schlite adapter bushing 1/4-28",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "2011",
+     "desc": "Schlite adapter bushing 3/8-32",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "H010G",
+     "desc": "Pins for H Scope .010 green",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "H015G",
+     "desc": "Pin for H Scope .015 green",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "30CT6X",
+     "desc": "30mm Doc's Choice Clear Target lens, 6X",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "3529",
+     "desc": ".029 pin for 2020 scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "RR35",
+     "desc": "Reducer ring for 35mm scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "35AXIS",
+     "desc": "Third axis tool for 35mm scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "SBAX49",
+     "desc": ".490 scope barrel",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "40H19",
+     "desc": "H hunting scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "95B LEVEL",
+     "desc": "Level for 35 and 40mm scopes",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "95R LEVEL",
+     "desc": "Level for 35 and 40mm scopes",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 RED",
+     "desc": "35mm scope caps and rings, Red",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "7003R",
+     "desc": "Right-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-11-27T14:29:29"
+ "updated": "2026-12-02T14:04:23"
 }
