@@ -4706,7 +4706,27 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "1360358",
+   "customer": "BEAR CREEK ARCHERY",
+   "date": "12/02/2026",
+   "added": "2026-12-02T14:37:18",
+   "source": "1360358.pdf",
+   "items": [
+    {
+     "part": "6002-L-BLACK",
+     "desc": "Left-hand V2 sight",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $14.00",
+    "Payment  -$396.46",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-02T14:04:23"
+ "updated": "2026-12-02T14:37:18"
 }
