@@ -4851,7 +4851,59 @@
     "Balance due  $0.00"
    ],
    "done": true
+  },
+  {
+   "invoice": "1360359",
+   "customer": "Joe Truslow",
+   "date": "12/02/2026",
+   "added": "2026-12-02T16:17:08",
+   "source": "1360359.pdf",
+   "items": [
+    {
+     "part": "4202",
+     "desc": "Ultimate quick disconnect, 10 degree",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4267",
+     "desc": "Rear V-bar mount",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4714",
+     "desc": "14 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4272",
+     "desc": "10 oz stack weight, black",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4624",
+     "desc": "Mod King SD 24\" stabilizer",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "6.  Other Product  V2 PRODUCT (HALF OFF BELOW)  1  $70.00  $70.00",
+    "Discount 50%  -$492.33",
+    "Shipping  $16.00",
+    "Payment  -$508.32",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-02T15:00:29"
+ "updated": "2026-12-02T16:17:08"
 }
