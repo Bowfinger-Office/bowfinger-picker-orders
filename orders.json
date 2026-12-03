@@ -4979,7 +4979,77 @@
     "2.  Other Product  H1 stop  1  $10.00  $10.00",
     "Shipping  $7.50"
    ]
+  },
+  {
+   "invoice": "SS-561544050",
+   "customer": "LEE HETLETVED",
+   "date": "12/03/2026",
+   "added": "2026-12-03T14:53:31",
+   "source": "Invoice_SS561544050.pdf",
+   "items": [
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4267",
+     "desc": "Rear V-bar mount",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4279",
+     "desc": "1 oz tungsten weight",
+     "qty": 7,
+     "check": false
+    },
+    {
+     "part": "6030",
+     "desc": "Clamp knob",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4165",
+     "desc": "Stainless blade for Arrow Rest",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4512",
+     "desc": "Mod King 12\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4530",
+     "desc": "Mod King 30\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4610",
+     "desc": "Mod King SD 10\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-03T14:27:46"
+ "updated": "2026-12-03T14:53:31"
 }
