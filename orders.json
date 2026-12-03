@@ -5049,7 +5049,27 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "SS-561544051",
+   "customer": "Anthony Carrillo",
+   "date": "12/03/2026",
+   "added": "2026-12-03T16:16:30",
+   "source": "SS-561544051.pdf",
+   "items": [
+    {
+     "part": "35GR",
+     "desc": "Gray filter kit for 35mm scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $76.90",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-03T14:53:31"
+ "updated": "2026-12-03T16:16:30"
 }
