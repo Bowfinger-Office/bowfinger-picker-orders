@@ -4903,7 +4903,50 @@
     "Payment  -$508.32",
     "Balance due  $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544047",
+   "customer": "Shannon Steinbach",
+   "date": "12/02/2026",
+   "added": "2026-12-03T10:37:44",
+   "source": "SS-561544047.pdf",
+   "items": [
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4015",
+     "desc": "40mm .015 pin",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH40MM5X",
+     "desc": "5X 40mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Amount Received: $881.75",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-02T16:17:08"
+ "updated": "2026-12-03T10:37:44"
 }
