@@ -4966,7 +4966,20 @@
     "Amount Received: $58.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544049",
+   "customer": "Julian Castruita",
+   "date": "12/03/2026",
+   "added": "2026-12-03T14:27:46",
+   "source": "SS-561544049.pdf",
+   "items": [],
+   "unmatched": [
+    "1.  Other Product  H1 pointer  1  $15.00  $15.00",
+    "2.  Other Product  H1 stop  1  $10.00  $10.00",
+    "Shipping  $7.50"
+   ]
   }
  ],
- "updated": "2026-12-03T10:39:44"
+ "updated": "2026-12-03T14:27:46"
 }
