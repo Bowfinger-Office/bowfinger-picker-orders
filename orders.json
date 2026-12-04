@@ -5106,25 +5106,6 @@
    ]
   },
   {
-   "invoice": "SS-561544056",
-   "customer": "Marie Crum, 160 Hull Road, Whipple, OH",
-   "date": "12/04/2026",
-   "added": "2026-12-04T11:18:52",
-   "source": "SS-561544056.pdf",
-   "items": [
-    {
-     "part": "4350",
-     "desc": "XCH 10\" stabilizer",
-     "qty": 1,
-     "check": false
-    }
-   ],
-   "unmatched": [
-    "Discount 20%  -$17.99",
-    "Shipping  $15.00"
-   ]
-  },
-  {
    "invoice": "SS-561544050",
    "customer": "LEE HETLETVED",
    "date": "12/03/2026",
@@ -5195,7 +5176,26 @@
    "unmatched": [
     "Shipping  $50.00"
    ]
+  },
+  {
+   "invoice": "SS-561544056",
+   "customer": "Marie Crum, 160 Hull Road, Whipple, OH Marie Crum, 160 Hull Road, Whipple,",
+   "date": "12/04/2026",
+   "added": "2026-12-04T15:20:44",
+   "source": "Invoice_SS561544056_resent.pdf",
+   "items": [
+    {
+     "part": "4350",
+     "desc": "XCH 10\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Ways to pay  DISCOUNT 20%  -17.99",
+    "BALANCE DUE  $71.96"
+   ]
   }
  ],
- "updated": "2026-12-04T12:22:37"
+ "updated": "2026-12-04T15:20:44"
 }
