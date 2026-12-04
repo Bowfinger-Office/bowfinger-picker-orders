@@ -5154,7 +5154,27 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "SS-561544055",
+   "customer": "tina marie crum",
+   "date": "12/04/2026",
+   "added": "2026-12-04T10:37:20",
+   "source": "SS-561544055.pdf",
+   "items": [
+    {
+     "part": "4352",
+     "desc": "XCH 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $103.90",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-04T10:34:39"
+ "updated": "2026-12-04T10:37:20"
 }
