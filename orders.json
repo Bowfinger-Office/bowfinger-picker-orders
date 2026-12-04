@@ -5126,7 +5126,35 @@
     "Amount Received: $140.80",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544054",
+   "customer": "APA ARCHERY",
+   "date": "12/04/2026",
+   "added": "2026-12-04T10:34:39",
+   "source": "Invoice_SS561544054.pdf",
+   "items": [
+    {
+     "part": "4400BL",
+     "desc": "6 inch Ultimate stabilizer",
+     "qty": 32,
+     "check": true
+    },
+    {
+     "part": "4401BL",
+     "desc": "8 inch Ultimate stabilizer",
+     "qty": 20,
+     "check": false
+    },
+    {
+     "part": "4402BL",
+     "desc": "10 inch Ultimate stabilizer",
+     "qty": 4,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-03T16:20:52"
+ "updated": "2026-12-04T10:34:39"
 }
