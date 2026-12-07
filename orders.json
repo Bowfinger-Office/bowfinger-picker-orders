@@ -5195,7 +5195,33 @@
     "Ways to pay  DISCOUNT 20%  -17.99",
     "BALANCE DUE  $71.96"
    ]
+  },
+  {
+   "invoice": "SS-561544057",
+   "customer": "zachary cornick",
+   "date": "12/06/2026",
+   "added": "2026-12-07T10:00:59",
+   "source": "SS-561544057.pdf",
+   "items": [
+    {
+     "part": "5030 PURPLE",
+     "desc": "30mm scope caps and rings, Purple",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5130 PURPLE",
+     "desc": "30mm peep insert, Purple",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $51.85",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-04T15:20:44"
+ "updated": "2026-12-07T10:00:59"
 }
