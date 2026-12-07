@@ -5324,7 +5324,119 @@
     "4.  SHIPPING  SHIPPING CHARGES  1  $15.00  $15.00",
     "Discount  -$6.57"
    ]
+  },
+  {
+   "invoice": "SS-561544062",
+   "customer": "Farron & Joey",
+   "date": "12/07/2026",
+   "added": "2026-12-07T14:59:40",
+   "source": "SS-561544062.pdf",
+   "items": [
+    {
+     "part": "4202",
+     "desc": "Ultimate quick disconnect, 10 degree",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "35KITR",
+     "desc": "2020 35mm scope, right-hand",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4267",
+     "desc": "Rear V-bar mount",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4015",
+     "desc": "40mm .015 pin",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40LS",
+     "desc": "40mm long shade",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "40LB",
+     "desc": "40mm lens base",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4714",
+     "desc": "14 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 WHITE",
+     "desc": "40mm peep insert, White",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 WHITE",
+     "desc": "40mm scope caps and rings, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4515",
+     "desc": "Mod King 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4527",
+     "desc": "Mod King 27\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH35MM4X",
+     "desc": "4X 35mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH40MM4X",
+     "desc": "4X 40mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-07T11:34:02"
+ "updated": "2026-12-07T14:59:40"
 }
