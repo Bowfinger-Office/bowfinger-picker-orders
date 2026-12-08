@@ -5456,7 +5456,32 @@
     "Amount Received: $129.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544064",
+   "customer": "jason johnston",
+   "date": "12/08/2026",
+   "added": "2026-12-08T11:06:36",
+   "source": "SS-561544064.pdf",
+   "items": [
+    {
+     "part": "3529",
+     "desc": ".029 pin for 2020 scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4029",
+     "desc": "40mm .029 pin",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-07T15:33:48"
+ "updated": "2026-12-08T11:06:36"
 }
