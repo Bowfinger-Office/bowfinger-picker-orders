@@ -5481,7 +5481,43 @@
     "Shipping: $13.95",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360360",
+   "customer": "TIMBER MESA OUTDOORS, 1190 EAST HUNING, SHOW",
+   "date": "12/08/2026",
+   "added": "2026-12-08T13:45:32",
+   "source": "Invoice_1360360.pdf",
+   "items": [
+    {
+     "part": "30KITR",
+     "desc": "2020 30mm scope kit, right-hand",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4266",
+     "desc": "Bar lock",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4355",
+     "desc": "XCH 30\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "BALANCE DUE  $600.83"
+   ]
   }
  ],
- "updated": "2026-12-08T11:06:36"
+ "updated": "2026-12-08T13:45:32"
 }
