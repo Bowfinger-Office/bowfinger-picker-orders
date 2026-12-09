@@ -5517,7 +5517,32 @@
    "unmatched": [
     "BALANCE DUE  $600.83"
    ]
+  },
+  {
+   "invoice": "1360361",
+   "customer": "Shannon Steinbach",
+   "date": "12/08/2026",
+   "added": "2026-12-09T08:43:03",
+   "source": "1360361.pdf",
+   "items": [
+    {
+     "part": "2001BLUE",
+     "desc": "Schlite sight light, blue LED",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH40MM3X",
+     "desc": "3X 40mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Amount Received: $239.90",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-08T13:45:32"
+ "updated": "2026-12-09T08:43:03"
 }
