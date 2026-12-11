@@ -5625,7 +5625,79 @@
     "Amount Received: $203.42",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360364",
+   "customer": "Fat Shafts Archery",
+   "date": "12/11/2026",
+   "added": "2026-12-11T10:49:24",
+   "source": "Invoice_1360364.pdf",
+   "items": [
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "4202",
+     "desc": "Ultimate quick disconnect, 10 degree",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "35KITR",
+     "desc": "2020 35mm scope, right-hand",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "3519",
+     "desc": ".019 pin for 2020 scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4260",
+     "desc": "Front V-bar mount",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4267",
+     "desc": "Rear V-bar mount",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4019",
+     "desc": "40mm .019 pin",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "BALANCE DUE  $1,489.70"
+   ]
   }
  ],
- "updated": "2026-12-11T10:35:39"
+ "updated": "2026-12-11T10:49:24"
 }
