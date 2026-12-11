@@ -5599,7 +5599,33 @@
     "Amount Received: $24.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544068",
+   "customer": "Michael Quanan",
+   "date": "12/10/2026",
+   "added": "2026-12-11T10:35:39",
+   "source": "SS-561544068.pdf",
+   "items": [
+    {
+     "part": "4364",
+     "desc": "FAX 15\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4367",
+     "desc": "FAX 30\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $29.42",
+    "Amount Received: $203.42",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-10T15:37:00"
+ "updated": "2026-12-11T10:35:39"
 }
