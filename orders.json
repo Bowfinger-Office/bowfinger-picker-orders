@@ -5757,7 +5757,40 @@
     "Payment  -$456.70",
     "Balance due  $0.00"
    ]
+  },
+  {
+   "invoice": "1360366",
+   "customer": "Tracy Bastek",
+   "date": "12/11/2026",
+   "added": "2026-12-11T15:23:16",
+   "source": "Invoice_1360366.pdf",
+   "items": [
+    {
+     "part": "5130 WHITE",
+     "desc": "30mm peep insert, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6030",
+     "desc": "Clamp knob",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5030 WHITE",
+     "desc": "30mm scope caps and rings, White",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$11.96",
+    "Shipping  $14.00",
+    "Payment  -$61.84",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-11T15:21:58"
+ "updated": "2026-12-11T15:23:16"
 }
