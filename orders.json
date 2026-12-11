@@ -5730,7 +5730,34 @@
     "Amount Received: $55.74",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360365",
+   "customer": "Chapman\u2019s Archery LLC",
+   "date": "12/11/2026",
+   "added": "2026-12-11T15:21:58",
+   "source": "Invoice_1360365.pdf",
+   "items": [
+    {
+     "part": "H010G",
+     "desc": "Pins for H Scope .010 green",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "7003R",
+     "desc": "Right-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "3.  BANNER 2  MEDIA ROOM  BANNER - SMALL -SIZE 1.7' X 3'  1  $0.00",
+    "Shipping  $14.00",
+    "Payment  -$456.70",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-11T13:21:23"
+ "updated": "2026-12-11T15:21:58"
 }
