@@ -5997,7 +5997,237 @@
     "Amount Received: $51.80",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360368",
+   "customer": "LANCASTER ARCHERY SUPPLY",
+   "date": "12/14/2026",
+   "added": "2026-12-14T14:53:47",
+   "source": "Invoice_1360368.pdf",
+   "items": [
+    {
+     "part": "4202",
+     "desc": "Ultimate quick disconnect, 10 degree",
+     "qty": 24,
+     "check": false
+    },
+    {
+     "part": "4400BL",
+     "desc": "6 inch Ultimate stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4401BL",
+     "desc": "8 inch Ultimate stabilizer",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "35KITL",
+     "desc": "2020 35mm scope, left-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "3519",
+     "desc": ".019 pin for 2020 scope",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "35LB",
+     "desc": "35mm scope lens base",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4261",
+     "desc": "Front mount, 0 degree",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "35THKLB",
+     "desc": "Thick lens base for 35mm scope",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "30RO",
+     "desc": "30mm redout filter kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "30KITR",
+     "desc": "2020 30mm scope kit, right-hand",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "SBAX49",
+     "desc": ".490 scope barrel",
+     "qty": 14,
+     "check": false
+    },
+    {
+     "part": "6201LH",
+     "desc": "Quiver spacer, left-hand",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "40KITL",
+     "desc": "40mm scope, left-hand",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 18,
+     "check": false
+    },
+    {
+     "part": "40SS",
+     "desc": "40mm short shade",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "40LB",
+     "desc": "40mm lens base",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40THKLB",
+     "desc": "40mm thick lens base",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40H19",
+     "desc": "H hunting scope",
+     "qty": 6,
+     "check": false
+    },
+    {
+     "part": "4280",
+     "desc": "Triad mount",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "5035 SILVER",
+     "desc": "35mm scope caps and rings, Silver",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 PINK",
+     "desc": "35mm scope caps and rings, Pink",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 BLACK",
+     "desc": "40mm scope caps and rings, Black",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5135 PINK",
+     "desc": "35mm peep insert, Pink",
+     "qty": 7,
+     "check": false
+    },
+    {
+     "part": "5140 GREEN",
+     "desc": "40mm peep insert, Green",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5140 PINK",
+     "desc": "40mm peep insert, Pink",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5140 ORANGE",
+     "desc": "40mm peep insert, Orange",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5140 WHITE",
+     "desc": "40mm peep insert, White",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "6015",
+     "desc": "String level",
+     "qty": 48,
+     "check": false
+    },
+    {
+     "part": "4272",
+     "desc": "10 oz stack weight, black",
+     "qty": 14,
+     "check": false
+    },
+    {
+     "part": "5140 YELLOW",
+     "desc": "40mm peep insert, Yellow",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4355",
+     "desc": "XCH 30\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4510",
+     "desc": "Mod King 10\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4512",
+     "desc": "Mod King 12\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4515",
+     "desc": "Mod King 15\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4530",
+     "desc": "Mod King 30\" stabilizer",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "1.350in -Right Hand-",
+    "1.750in -Right Hand-",
+    "1.750in -Left Hand-"
+   ]
   }
  ],
- "updated": "2026-12-14T14:41:25"
+ "updated": "2026-12-14T14:53:47"
 }
