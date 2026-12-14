@@ -5945,7 +5945,7 @@
    "invoice": "1360367",
    "customer": "Charles Andy Hunnell",
    "date": "12/14/2026",
-   "added": "2026-12-14T11:59:13",
+   "added": "2026-12-14T14:11:19",
    "source": "Invoice_1360367.pdf",
    "items": [
     {
@@ -5961,8 +5961,8 @@
      "check": false
     },
     {
-     "part": "6060BLK",
-     "desc": "Black sight tape cover",
+     "part": "6060ORNG",
+     "desc": "Orange sight tape cover",
      "qty": 1,
      "check": false
     }
@@ -5973,5 +5973,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T11:59:13"
+ "updated": "2026-12-14T14:11:19"
 }
