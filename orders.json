@@ -5875,7 +5875,27 @@
     "Amount Received: $529.95",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544078",
+   "customer": "Daniel Abbe",
+   "date": "12/14/2026",
+   "added": "2026-12-14T10:32:47",
+   "source": "SS-561544078.pdf",
+   "items": [
+    {
+     "part": "RR35",
+     "desc": "Reducer ring for 35mm scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $38.90",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-14T10:30:48"
+ "updated": "2026-12-14T10:32:47"
 }
