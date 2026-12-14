@@ -5810,7 +5810,21 @@
     "Amount Received: $58.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544075",
+   "customer": "Stephen Lipps",
+   "date": "12/14/2026",
+   "added": "2026-12-14T10:28:54",
+   "source": "SS-561544075.pdf",
+   "items": [],
+   "unmatched": [
+    "1.  Other Product  Sprinter Van Zone Cup Holder (B08K1NJ9V2), Amazon order 112-1702452-3327425  1  $39.99  $39.99",
+    "Shipping: $12.95",
+    "Amount Received: $56.12",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-14T10:27:38"
+ "updated": "2026-12-14T10:28:54"
 }
