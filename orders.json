@@ -5940,7 +5940,38 @@
     "Amount Received: $63.85",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360367",
+   "customer": "Charles Andy Hunnell",
+   "date": "12/14/2026",
+   "added": "2026-12-14T11:59:13",
+   "source": "Invoice_1360367.pdf",
+   "items": [
+    {
+     "part": "6020",
+     "desc": "Sight level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6015",
+     "desc": "String level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6060BLK",
+     "desc": "Black sight tape cover",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Ways to pay  SHIPPING  15.00",
+    "BALANCE DUE  $63.80"
+   ]
   }
  ],
- "updated": "2026-12-14T11:11:26"
+ "updated": "2026-12-14T11:59:13"
 }
