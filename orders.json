@@ -5856,7 +5856,26 @@
     "Amount Received: $73.75",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544077",
+   "customer": "jeffrey boitel",
+   "date": "12/14/2026",
+   "added": "2026-12-14T10:30:48",
+   "source": "SS-561544077.pdf",
+   "items": [
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Amount Received: $529.95",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-14T10:29:58"
+ "updated": "2026-12-14T10:30:48"
 }
