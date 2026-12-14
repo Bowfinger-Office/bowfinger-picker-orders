@@ -5824,7 +5824,39 @@
     "Amount Received: $56.12",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544076",
+   "customer": "jimmy huttel",
+   "date": "12/14/2026",
+   "added": "2026-12-14T10:29:58",
+   "source": "SS-561544076.pdf",
+   "items": [
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 ORANGE",
+     "desc": "40mm scope caps and rings, Orange",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 ORANGE",
+     "desc": "40mm peep insert, Orange",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $73.75",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-14T10:28:54"
+ "updated": "2026-12-14T10:29:58"
 }
