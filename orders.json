@@ -6297,7 +6297,7 @@
    "invoice": "1360364",
    "customer": "Fat Shafts Archery",
    "date": "12/11/2026",
-   "added": "2026-12-15T13:51:47",
+   "added": "2026-12-15T15:01:51",
    "source": "Invoice_1360364.pdf",
    "items": [
     {
@@ -6362,9 +6362,10 @@
     }
    ],
    "unmatched": [
-    "BALANCE DUE  $1,906.05"
+    "Ways to pay  SHIPPING  60.00",
+    "BALANCE DUE  $1,868.58"
    ]
   }
  ],
- "updated": "2026-12-15T13:51:47"
+ "updated": "2026-12-15T15:01:51"
 }
