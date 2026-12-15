@@ -6333,7 +6333,7 @@
    "invoice": "1360369",
    "customer": "TAYLORS ARCHERY",
    "date": "12/14/2026",
-   "added": "2026-12-15T13:34:39",
+   "added": "2026-12-15T13:38:15",
    "source": "Invoice_1360369.pdf",
    "items": [
     {
@@ -6361,8 +6361,10 @@
      "check": false
     }
    ],
-   "unmatched": []
+   "unmatched": [
+    "Shipping  $16.00"
+   ]
   }
  ],
- "updated": "2026-12-15T13:34:39"
+ "updated": "2026-12-15T13:38:15"
 }
