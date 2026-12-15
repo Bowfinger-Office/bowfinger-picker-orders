@@ -6227,7 +6227,89 @@
     "1.750in -Right Hand-",
     "1.750in -Left Hand-"
    ]
+  },
+  {
+   "invoice": "1360370",
+   "customer": "Vives Arqueria",
+   "date": "12/15/2026",
+   "added": "2026-12-15T10:10:21",
+   "source": "Invoice_1360370.pdf",
+   "items": [
+    {
+     "part": "35KITR",
+     "desc": "2020 35mm scope, right-hand",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "3529",
+     "desc": ".029 pin for 2020 scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "6030",
+     "desc": "Clamp knob",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4363",
+     "desc": "FAX 12\" stabilizer",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "4365",
+     "desc": "FAX 26\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4366",
+     "desc": "FAX 28\" stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4367",
+     "desc": "FAX 30\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "7002R",
+     "desc": "Right-hand H1 sight no scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "365GH35MM6X",
+     "desc": "6X 35mm XFocus lens for 20/20 scope",
+     "qty": 3,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "HAND PICK: 1  6002R-BLACK  1 SIGHT V2 - RIGHT HAND - BLACK - Fernando personal - 50% off  (BAY 3)",
+    "HAND PICK: 1  35KITR  20/20 35mm SCOPE KIT - RIGHT HAND - Fernando personal - 50% off",
+    "HAND PICK: 1  TKIT  TUBE ADAPTER KIT - Fernando personal - 50% off",
+    "HAND PICK: 1  3529  .029 PIN FOR 20/20 35mm SCOPE - Fernando personal - 50% off",
+    "HAND PICK: 1  365GH35MM6X  6X 35MM XFOCUS LENS FOR 20/20 SCOPE - Fernando personal - volume dealer  (Shipping bench)"
+   ]
   }
  ],
- "updated": "2026-12-14T14:53:47"
+ "updated": "2026-12-15T10:10:21"
 }
