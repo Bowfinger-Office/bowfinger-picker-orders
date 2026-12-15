@@ -6309,7 +6309,26 @@
     "HAND PICK: 1  3529  .029 PIN FOR 20/20 35mm SCOPE - Fernando personal - 50% off",
     "HAND PICK: 1  365GH35MM6X  6X 35MM XFOCUS LENS FOR 20/20 SCOPE - Fernando personal - volume dealer  (Shipping bench)"
    ]
+  },
+  {
+   "invoice": "1360372",
+   "customer": "Andrew Cosgrave-Lyons",
+   "date": "12/15/2026",
+   "added": "2026-12-15T10:37:56",
+   "source": "Invoice_1360372.pdf",
+   "items": [
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Ways to pay  SHIPPING  70.00",
+    "BALANCE DUE  $599.95"
+   ]
   }
  ],
- "updated": "2026-12-15T10:10:21"
+ "updated": "2026-12-15T10:37:56"
 }
