@@ -6328,7 +6328,41 @@
     "Ways to pay  SHIPPING  70.00",
     "BALANCE DUE  $599.95"
    ]
+  },
+  {
+   "invoice": "1360369",
+   "customer": "TAYLORS ARCHERY",
+   "date": "12/14/2026",
+   "added": "2026-12-15T13:34:39",
+   "source": "Invoice_1360369.pdf",
+   "items": [
+    {
+     "part": "4400BL",
+     "desc": "6 inch Ultimate stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4401BL",
+     "desc": "8 inch Ultimate stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4708",
+     "desc": "8 inch XL stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4352",
+     "desc": "XCH 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-15T10:37:56"
+ "updated": "2026-12-15T13:34:39"
 }
