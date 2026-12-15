@@ -6365,7 +6365,89 @@
     "Ways to pay  SHIPPING  60.00",
     "BALANCE DUE  $1,868.58"
    ]
+  },
+  {
+   "invoice": "1360373",
+   "customer": "hoffman archery",
+   "date": "12/15/2026",
+   "added": "2026-12-15T15:06:29",
+   "source": "Invoice_1360373.pdf",
+   "items": [
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4400BL",
+     "desc": "6 inch Ultimate stabilizer",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4015",
+     "desc": "40mm .015 pin",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4708",
+     "desc": "8 inch XL stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4712",
+     "desc": "12 inch XL stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4714",
+     "desc": "14 inch XL stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "5135 WHITE",
+     "desc": "35mm peep insert, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5040 WHITE",
+     "desc": "40mm scope caps and rings, White",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 WHITE",
+     "desc": "35mm scope caps and rings, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "7003L",
+     "desc": "Left-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-15T15:01:51"
+ "updated": "2026-12-15T15:06:29"
 }
