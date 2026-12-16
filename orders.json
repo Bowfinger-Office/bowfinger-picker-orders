@@ -6567,7 +6567,25 @@
     "Payment  -$106.76",
     "Balance due  $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544085",
+   "customer": "LEE HETLETVED",
+   "date": "12/16/2026",
+   "added": "2026-12-16T16:01:18",
+   "source": "Invoice_SS561544085.pdf",
+   "items": [
+    {
+     "part": "4165",
+     "desc": "Stainless blade for Arrow Rest",
+     "qty": 4,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $7.00"
+   ]
   }
  ],
- "updated": "2026-12-16T13:17:56"
+ "updated": "2026-12-16T16:01:18"
 }
