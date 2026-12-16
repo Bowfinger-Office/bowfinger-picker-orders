@@ -6447,7 +6447,27 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "SS-561544081",
+   "customer": "trish maxwell",
+   "date": "12/16/2026",
+   "added": "2026-12-16T07:31:55",
+   "source": "SS-561544081.pdf",
+   "items": [
+    {
+     "part": "5130 WHITE",
+     "desc": "30mm peep insert, White",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $24.90",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-15T15:06:29"
+ "updated": "2026-12-16T07:31:55"
 }
