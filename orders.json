@@ -6522,7 +6522,28 @@
     "1.  Other Product  replacement launcher arms  4  $0.00  $0.00",
     "Shipping  $7.00"
    ]
+  },
+  {
+   "invoice": "1360374",
+   "customer": "Thad Blackwell",
+   "date": "12/16/2026",
+   "added": "2026-12-16T13:17:56",
+   "source": "Invoice_1360374.pdf",
+   "items": [
+    {
+     "part": "4265",
+     "desc": "Front mount, 10 degree down",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$23.19",
+    "Shipping  $14.00",
+    "Payment  -$106.76",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-16T12:41:21"
+ "updated": "2026-12-16T13:17:56"
 }
