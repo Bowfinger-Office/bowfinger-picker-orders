@@ -6605,7 +6605,33 @@
     "Amount Received: $53.85",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544087",
+   "customer": "Troy Pearson",
+   "date": "12/17/2026",
+   "added": "2026-12-17T08:16:56",
+   "source": "SS-561544087.pdf",
+   "items": [
+    {
+     "part": "2005BLUE",
+     "desc": "Schlite replacement LED lead - blue",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "2006VIOLET",
+     "desc": "Schlite replacement LED lead - violet",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $53.85",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-17T08:15:46"
+ "updated": "2026-12-17T08:16:56"
 }
