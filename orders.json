@@ -6774,7 +6774,49 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "1360379",
+   "customer": "KEVIN BROADNAX",
+   "date": "12/18/2026",
+   "added": "2026-12-18T16:05:30",
+   "source": "Invoice_1360379.pdf",
+   "items": [
+    {
+     "part": "4261",
+     "desc": "Front mount, 0 degree",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4714",
+     "desc": "14 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4272",
+     "desc": "10 oz stack weight, black",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "7003R",
+     "desc": "Right-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $8.00"
+   ]
   }
  ],
- "updated": "2026-12-18T14:43:08"
+ "updated": "2026-12-18T16:05:30"
 }
