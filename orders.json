@@ -6706,7 +6706,41 @@
     "Amount Received: $45.85",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360377",
+   "customer": "Advantage Archery",
+   "date": "12/18/2026",
+   "added": "2026-12-18T12:04:02",
+   "source": "Invoice_1360377.pdf",
+   "items": [
+    {
+     "part": "35KITR",
+     "desc": "2020 35mm scope, right-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "3515",
+     "desc": ".015 pin for 2020 scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "6002-L-BLACK",
+     "desc": "Left-hand V2 sight",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-18T10:32:45"
+ "updated": "2026-12-18T12:04:02"
 }
