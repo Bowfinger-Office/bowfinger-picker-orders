@@ -6740,7 +6740,41 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "1360378",
+   "customer": "SUNRISE ARCHERY SALES",
+   "date": "12/18/2026",
+   "added": "2026-12-18T14:43:08",
+   "source": "Invoice_1360378.pdf",
+   "items": [
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4202",
+     "desc": "Ultimate quick disconnect, 10 degree",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 6,
+     "check": false
+    },
+    {
+     "part": "5135 WHITE",
+     "desc": "35mm peep insert, White",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-18T12:04:02"
+ "updated": "2026-12-18T14:43:08"
 }
