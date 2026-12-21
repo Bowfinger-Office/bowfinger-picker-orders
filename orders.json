@@ -6926,21 +6926,33 @@
    "invoice": "SS-561544094",
    "customer": "Kevin Benner",
    "date": "12/21/2026",
-   "added": "2026-12-21T12:55:09",
-   "source": "Invoice_SS561544094.pdf",
+   "added": "2026-12-21T13:25:32",
+   "source": "Invoice_SS561544094_1324.pdf",
    "items": [
+    {
+     "part": "30CT6X",
+     "desc": "30mm Doc's Choice Clear Target lens, 6X",
+     "qty": 1,
+     "check": false
+    },
     {
      "part": "30KITL",
      "desc": "2020 30mm scope kit, left-hand",
      "qty": 1,
      "check": false
+    },
+    {
+     "part": "6010",
+     "desc": "Pin lock clamp and scope barrel",
+     "qty": 1,
+     "check": false
     }
    ],
    "unmatched": [
-    "Discount 30%  -$55.48",
+    "Discount 30%  -$104.07",
     "Shipping  $50.00"
    ]
   }
  ],
- "updated": "2026-12-21T12:55:09"
+ "updated": "2026-12-21T13:25:32"
 }
