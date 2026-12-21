@@ -6816,7 +6816,25 @@
    "unmatched": [
     "Shipping  $8.00"
    ]
+  },
+  {
+   "invoice": "1360380",
+   "customer": "XPERT ARCHERY",
+   "date": "12/21/2026",
+   "added": "2026-12-21T11:03:42",
+   "source": "Invoice_1360380.pdf",
+   "items": [
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping $16.00"
+   ]
   }
  ],
- "updated": "2026-12-18T16:05:30"
+ "updated": "2026-12-21T11:03:42"
 }
