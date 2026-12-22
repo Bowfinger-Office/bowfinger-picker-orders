@@ -6952,7 +6952,45 @@
     "Discount 30%  -$104.07",
     "Shipping  $50.00"
    ]
+  },
+  {
+   "invoice": "1360383",
+   "customer": "Brandon Rupnow",
+   "date": "12/22/2026",
+   "added": "2026-12-22T09:34:13",
+   "source": "1360383.pdf",
+   "items": [
+    {
+     "part": "3510",
+     "desc": ".010 pin for 2020 scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6003",
+     "desc": "Offset bar for One sight",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6030",
+     "desc": "Clamp knob",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $116.75",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-21T13:25:32"
+ "updated": "2026-12-22T09:34:13"
 }
