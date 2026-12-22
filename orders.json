@@ -6990,7 +6990,71 @@
     "Amount Received: $116.75",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360384",
+   "customer": "KINSEY'S",
+   "date": "12/22/2026",
+   "added": "2026-12-22T10:58:36",
+   "source": "Invoice_1360384.pdf",
+   "items": [
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4263",
+     "desc": "1/4-20 bolt through",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "4010",
+     "desc": "40mm .010 pin",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4015",
+     "desc": "40mm .015 pin",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4712",
+     "desc": "12 inch XL stabilizer",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4256",
+     "desc": "Barkbuster side mount with quick disconnect",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 4,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-22T09:34:13"
+ "updated": "2026-12-22T10:58:36"
 }
