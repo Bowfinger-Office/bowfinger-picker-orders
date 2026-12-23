@@ -7126,7 +7126,35 @@
     "Amount Received: $66.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360388",
+   "customer": "John Ball",
+   "date": "12/23/2026",
+   "added": "2026-12-23T14:00:31",
+   "source": "Invoice_1360388.pdf",
+   "items": [
+    {
+     "part": "6010",
+     "desc": "Pin lock clamp and scope barrel",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "3.  Other Product  XL TIDAL WAVE  1  $25.00  $25.00",
+    "Discount 50%  -$295.95",
+    "Shipping  $14.00",
+    "Payment  -$309.95",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-23T13:10:26"
+ "updated": "2026-12-23T14:00:31"
 }
