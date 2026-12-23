@@ -7106,7 +7106,27 @@
     "Discount 50%  -$289.98",
     "Shipping  $14.00"
    ]
+  },
+  {
+   "invoice": "1360387",
+   "customer": "Michael Shaker",
+   "date": "12/23/2026",
+   "added": "2026-12-23T13:10:26",
+   "source": "1360387.pdf",
+   "items": [
+    {
+     "part": "4256",
+     "desc": "Barkbuster side mount with quick disconnect",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $66.90",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-23T12:27:29"
+ "updated": "2026-12-23T13:10:26"
 }
