@@ -6737,6 +6737,12 @@
      "desc": "Right-hand One sight V2",
      "qty": 2,
      "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 2,
+     "check": false
     }
    ],
    "unmatched": []
