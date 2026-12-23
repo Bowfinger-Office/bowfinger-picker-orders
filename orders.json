@@ -6723,7 +6723,7 @@
     {
      "part": "3515",
      "desc": ".015 pin for 2020 scope",
-     "qty": 2,
+     "qty": 4,
      "check": false
     },
     {
@@ -6735,12 +6735,18 @@
     {
      "part": "6002R-BLACK",
      "desc": "Right-hand One sight V2",
-     "qty": 2,
+     "qty": 1,
      "check": false
     },
     {
      "part": "TKIT",
      "desc": "Tube kit",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "35KITL",
+     "desc": "2020 35mm scope, left-hand",
      "qty": 2,
      "check": false
     }
