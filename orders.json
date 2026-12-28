@@ -7352,7 +7352,71 @@
    "unmatched": [
     "Discount 50%  -$301.90"
    ]
+  },
+  {
+   "invoice": "1360392",
+   "customer": "hoffman archery",
+   "date": "12/28/2026",
+   "added": "2026-12-28T10:30:07",
+   "source": "Invoice_1360392.pdf",
+   "items": [
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4400BL",
+     "desc": "6 inch Ultimate stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4708",
+     "desc": "8 inch XL stabilizer",
+     "qty": 6,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "4712",
+     "desc": "12 inch XL stabilizer",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "365GH40MM4X",
+     "desc": "4X 40mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH40MM6X",
+     "desc": "6X 40mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-28T10:22:55"
+ "updated": "2026-12-28T10:30:07"
 }
