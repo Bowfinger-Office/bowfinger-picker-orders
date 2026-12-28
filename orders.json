@@ -7316,7 +7316,43 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "1360391",
+   "customer": "Francesco Sterza",
+   "date": "12/28/2026",
+   "added": "2026-12-28T10:22:55",
+   "source": "Invoice_1360391.pdf",
+   "items": [
+    {
+     "part": "6020",
+     "desc": "Sight level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6015",
+     "desc": "String level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6010",
+     "desc": "Pin lock clamp and scope barrel",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002-L-BLACK",
+     "desc": "Left-hand V2 sight",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 50%  -$301.90"
+   ]
   }
  ],
- "updated": "2026-12-28T10:20:20"
+ "updated": "2026-12-28T10:22:55"
 }
