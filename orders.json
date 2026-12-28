@@ -7486,7 +7486,39 @@
     "Amount Received: $113.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360396",
+   "customer": "Art Taylor",
+   "date": "12/28/2026",
+   "added": "2026-12-28T11:03:43",
+   "source": "1360396.pdf",
+   "items": [
+    {
+     "part": "3019",
+     "desc": "30mm .019 pin",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "8B LEVEL",
+     "desc": "Level for 30mm scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $49.12",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-28T11:01:55"
+ "updated": "2026-12-28T11:03:43"
 }
