@@ -7597,7 +7597,41 @@
     "4.  Other Product  PLASTIC LAUNCHER  3  $0.00  $0.00",
     "Balance due $1,057.46"
    ]
+  },
+  {
+   "invoice": "1360398",
+   "customer": "caden tufts",
+   "date": "12/28/2026",
+   "added": "2026-12-28T16:23:14",
+   "source": "Invoice_1360398.pdf",
+   "items": [
+    {
+     "part": "5030 BLACK",
+     "desc": "30mm scope caps and rings, Black",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6011",
+     "desc": "Pin lock clamp only",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "7003R",
+     "desc": "Right-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "2.  Other Product  V2 BAR WITH CLAMP  1  $45.00  $45.00",
+    "Discount 20%  -$104.20",
+    "Shipping  $14.00",
+    "Payment  -$430.80",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-28T14:43:03"
+ "updated": "2026-12-28T16:23:14"
 }
