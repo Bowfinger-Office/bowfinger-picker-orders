@@ -7416,7 +7416,38 @@
     }
    ],
    "unmatched": []
+  },
+  {
+   "invoice": "1360393",
+   "customer": "Joseph Simpson",
+   "date": "12/28/2026",
+   "added": "2026-12-28T11:00:00",
+   "source": "1360393.pdf",
+   "items": [
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4010",
+     "desc": "40mm .010 pin",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "365GH40MM6X",
+     "desc": "6X 40mm XFocus lens for 20/20 scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Amount Received: $178.95",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-28T10:30:07"
+ "updated": "2026-12-28T11:00:00"
 }
