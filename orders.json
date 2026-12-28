@@ -7518,7 +7518,86 @@
     "Amount Received: $49.12",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360397",
+   "customer": "LES BAGLEYS ARCHERY",
+   "date": "12/28/2026",
+   "added": "2026-12-28T14:43:03",
+   "source": "1360397.pdf",
+   "items": [
+    {
+     "part": "4166",
+     "desc": "Medusa Max Pro Arrow Rest",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4401BL",
+     "desc": "8 inch Ultimate stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4402BL",
+     "desc": "10 inch Ultimate stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4200",
+     "desc": "Barkbuster quick disconnect",
+     "qty": 6,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4010",
+     "desc": "40mm .010 pin",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4708",
+     "desc": "8 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4710",
+     "desc": "10 inch XL stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4165",
+     "desc": "Stainless blade for Arrow Rest",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "4.  Other Product  PLASTIC LAUNCHER  3  $0.00  $0.00",
+    "Balance due $1,057.46"
+   ]
   }
  ],
- "updated": "2026-12-28T11:03:43"
+ "updated": "2026-12-28T14:43:03"
 }
