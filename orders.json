@@ -7180,7 +7180,143 @@
     "Amount Received: $46.80",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360390",
+   "customer": "KINSEY'S",
+   "date": "12/28/2026",
+   "added": "2026-12-28T10:20:20",
+   "source": "Invoice_1360390.pdf",
+   "items": [
+    {
+     "part": "2001BLUE",
+     "desc": "Schlite sight light, blue LED",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "2002VIOLET",
+     "desc": "Schlite sight light, violet LED",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "2010",
+     "desc": "Schlite adapter bushing 1/4-28",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "2011",
+     "desc": "Schlite adapter bushing 3/8-32",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "H010G",
+     "desc": "Pins for H Scope .010 green",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "H015G",
+     "desc": "Pin for H Scope .015 green",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4202",
+     "desc": "Ultimate quick disconnect, 10 degree",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "35KITL",
+     "desc": "2020 35mm scope, left-hand",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "35KITR",
+     "desc": "2020 35mm scope, right-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "3515",
+     "desc": ".015 pin for 2020 scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "3519",
+     "desc": ".019 pin for 2020 scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "SBAX49",
+     "desc": ".490 scope barrel",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "40H19",
+     "desc": "H hunting scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "6020",
+     "desc": "Sight level",
+     "qty": 6,
+     "check": false
+    },
+    {
+     "part": "7002L",
+     "desc": "Left-hand H1 sight no scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "7003L",
+     "desc": "Left-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "7003R",
+     "desc": "Right-hand H1 sight with scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "7002R",
+     "desc": "Right-hand H1 sight no scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "2012",
+     "desc": "Schlite adapter bushing 3/8-24 (Black Gold)",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-12-23T14:04:24"
+ "updated": "2026-12-28T10:20:20"
 }
