@@ -7653,7 +7653,34 @@
     "Amount Received: $141.92",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360400",
+   "customer": "mollie wright",
+   "date": "12/29/2026",
+   "added": "2026-12-29T14:09:03",
+   "source": "Invoice_1360400.pdf",
+   "items": [
+    {
+     "part": "4615",
+     "desc": "Mod King SD 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4627",
+     "desc": "Mod King SD 27\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$75.58",
+    "Shipping  $15.00",
+    "Payment  -$317.32",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-29T11:24:04"
+ "updated": "2026-12-29T14:09:03"
 }
