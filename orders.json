@@ -7967,7 +7967,92 @@
    "unmatched": [
     "Balance due $60.00"
    ]
+  },
+  {
+   "invoice": "1360404",
+   "customer": "MBO Ventures LLC (Silver City Archery Co.)",
+   "date": "12/30/2026",
+   "added": "2026-12-30T16:09:35",
+   "source": "Invoice_1360404.pdf",
+   "items": [
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4010",
+     "desc": "40mm .010 pin",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "4015",
+     "desc": "40mm .015 pin",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "RR40",
+     "desc": "40mm reducer ring",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "40AXIS",
+     "desc": "40mm third axis tool",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 WHITE",
+     "desc": "40mm peep insert, White",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "95B LEVEL",
+     "desc": "Level for 35 and 40mm scopes",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "95G LEVEL",
+     "desc": "Level for 35 and 40mm scopes",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "365GH40MM4X",
+     "desc": "4X 40mm XFocus lens for 20/20 scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "365GH40MM6X",
+     "desc": "6X 40mm XFocus lens for 20/20 scope",
+     "qty": 2,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "4.  Other Product  6 INDIVIDUAL 3\" SET SCREWS (5/16 - 24 THREAD) - loose screws, not a pack  6  $3.00  $18.00",
+    "Balance due  $2,130.98"
+   ]
   }
  ],
- "updated": "2026-12-30T12:10:10"
+ "updated": "2026-12-30T16:09:35"
 }
