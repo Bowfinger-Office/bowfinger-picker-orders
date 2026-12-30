@@ -7700,7 +7700,28 @@
     "Amount Received: $66.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360402",
+   "customer": "Thad Blackwell",
+   "date": "12/30/2026",
+   "added": "2026-12-30T11:09:33",
+   "source": "Invoice_1360402.pdf",
+   "items": [
+    {
+     "part": "4265",
+     "desc": "Front mount, 10 degree down",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$23.19",
+    "Shipping  $14.00",
+    "Payment  -$106.76",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-30T07:24:55"
+ "updated": "2026-12-30T11:09:33"
 }
