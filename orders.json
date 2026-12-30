@@ -7721,7 +7721,253 @@
     "Payment  -$106.76",
     "Balance due  $0.00"
    ]
+  },
+  {
+   "invoice": "1360403",
+   "customer": "Julien Thieffine",
+   "date": "12/30/2026",
+   "added": "2026-12-30T12:10:10",
+   "source": "1360403.pdf",
+   "items": [
+    {
+     "part": "5030 ORANGE",
+     "desc": "30mm scope caps and rings, Orange",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 ORANGE",
+     "desc": "35mm scope caps and rings, Orange",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 ORANGE",
+     "desc": "40mm scope caps and rings, Orange",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5030 PINK",
+     "desc": "30mm scope caps and rings, Pink",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 PINK",
+     "desc": "35mm scope caps and rings, Pink",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 PINK",
+     "desc": "40mm scope caps and rings, Pink",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5030 BLACK",
+     "desc": "30mm scope caps and rings, Black",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 BLACK",
+     "desc": "35mm scope caps and rings, Black",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 BLACK",
+     "desc": "40mm scope caps and rings, Black",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5030 GREEN",
+     "desc": "30mm scope caps and rings, Green",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 GREEN",
+     "desc": "35mm scope caps and rings, Green",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 GREEN",
+     "desc": "40mm scope caps and rings, Green",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5130 GREEN",
+     "desc": "30mm peep insert, Green",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5130 PINK",
+     "desc": "30mm peep insert, Pink",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5135 GREEN",
+     "desc": "35mm peep insert, Green",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5135 PINK",
+     "desc": "35mm peep insert, Pink",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 GREEN",
+     "desc": "40mm peep insert, Green",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 PINK",
+     "desc": "40mm peep insert, Pink",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5130 ORANGE",
+     "desc": "30mm peep insert, Orange",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5130 WHITE",
+     "desc": "30mm peep insert, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5135 ORANGE",
+     "desc": "35mm peep insert, Orange",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5135 WHITE",
+     "desc": "35mm peep insert, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 ORANGE",
+     "desc": "40mm peep insert, Orange",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 WHITE",
+     "desc": "40mm peep insert, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5040 RED",
+     "desc": "40mm scope caps and rings, Red",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 WHITE",
+     "desc": "40mm scope caps and rings, White",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5040 BLUE",
+     "desc": "40mm scope caps and rings, Blue",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 RED",
+     "desc": "35mm scope caps and rings, Red",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 WHITE",
+     "desc": "35mm scope caps and rings, White",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 BLUE",
+     "desc": "35mm scope caps and rings, Blue",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5030 RED",
+     "desc": "30mm scope caps and rings, Red",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5030 WHITE",
+     "desc": "30mm scope caps and rings, White",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5030 BLUE",
+     "desc": "30mm scope caps and rings, Blue",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5130 YELLOW",
+     "desc": "30mm peep insert, Yellow",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5135 YELLOW",
+     "desc": "35mm peep insert, Yellow",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 YELLOW",
+     "desc": "40mm peep insert, Yellow",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5130 PURPLE",
+     "desc": "30mm peep insert, Purple",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5135 PURPLE",
+     "desc": "35mm peep insert, Purple",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5140 PURPLE",
+     "desc": "40mm peep insert, Purple",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Balance due $60.00"
+   ]
   }
  ],
- "updated": "2026-12-30T11:09:33"
+ "updated": "2026-12-30T12:10:10"
 }
