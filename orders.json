@@ -8052,7 +8052,97 @@
     "4.  Other Product  6 INDIVIDUAL 3\" SET SCREWS (5/16 - 24 THREAD) - loose screws, not a pack  6  $3.00  $18.00",
     "Balance due  $2,130.98"
    ]
+  },
+  {
+   "invoice": "1360405",
+   "customer": "Starz Bowstrings and outdoor llc",
+   "date": "12/31/2026",
+   "added": "2026-12-31T11:50:07",
+   "source": "1360405.pdf",
+   "items": [
+    {
+     "part": "35CT6X",
+     "desc": "35mm Doc's Choice Clear Target lens, 6X",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "3515",
+     "desc": ".015 pin for 2020 scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 7,
+     "check": false
+    },
+    {
+     "part": "4015",
+     "desc": "40mm .015 pin",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 BLACK",
+     "desc": "35mm scope caps and rings, Black",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5040 BLACK",
+     "desc": "40mm scope caps and rings, Black",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5040 GREEN",
+     "desc": "40mm scope caps and rings, Green",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "95G LEVEL",
+     "desc": "Level for 35 and 40mm scopes",
+     "qty": 12,
+     "check": false
+    },
+    {
+     "part": "5040 WHITE",
+     "desc": "40mm scope caps and rings, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5035 PURPLE",
+     "desc": "35mm scope caps and rings, Purple",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5035 RED",
+     "desc": "35mm scope caps and rings, Red",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5035 WHITE",
+     "desc": "35mm scope caps and rings, White",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5035 BLUE",
+     "desc": "35mm scope caps and rings, Blue",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Balance due $357.39"
+   ]
   }
  ],
- "updated": "2026-12-30T16:09:35"
+ "updated": "2026-12-31T11:50:07"
 }
