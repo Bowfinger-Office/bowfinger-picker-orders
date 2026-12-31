@@ -8145,7 +8145,51 @@
         "Payment -$374.39",
         "Balance due $0.00"
       ]
+    },
+    {
+      "invoice": "1360406",
+      "customer": "Tad Lenhart",
+      "date": "12/31/2026",
+      "added": "2026-12-31T16:36:14",
+      "source": "1360406.pdf",
+      "items": [
+        {
+          "part": "3019",
+          "desc": "30mm .019 pin",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "30KITR",
+          "desc": "2020 30mm scope kit, right-hand",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "TKIT",
+          "desc": "Tube kit",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "5130 WHITE",
+          "desc": "30mm peep insert, White",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "365GH30MM5X",
+          "desc": "5X 30mm XFocus lens for 20/20 scope",
+          "qty": 1,
+          "check": false
+        }
+      ],
+      "unmatched": [
+        "Discount: -$72.55",
+        "Amount Received: $290.20",
+        "Balance Due: $0.00"
+      ]
     }
   ],
-  "updated": "2026-12-31T12:32:09"
+  "updated": "2026-12-31T16:36:14"
 }
