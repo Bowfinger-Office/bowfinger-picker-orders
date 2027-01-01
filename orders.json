@@ -8189,7 +8189,92 @@
         "Amount Received: $290.20",
         "Balance Due: $0.00"
       ]
+    },
+    {
+      "invoice": "1360407",
+      "customer": "addie shoemake",
+      "date": "12/31/2026",
+      "added": "2027-01-01T07:36:44",
+      "source": "1360407.pdf",
+      "items": [
+        {
+          "part": "2002VIOLET",
+          "desc": "Schlite sight light, violet LED",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "4166",
+          "desc": "Medusa Max Pro Arrow Rest",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "35KITR",
+          "desc": "2020 35mm scope, right-hand",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "3515",
+          "desc": ".015 pin for 2020 scope",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "3519",
+          "desc": ".019 pin for 2020 scope",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "3529",
+          "desc": ".029 pin for 2020 scope",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "RR35",
+          "desc": "Reducer ring for 35mm scope",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "3010",
+          "desc": "30mm .010 pin",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "3019",
+          "desc": "30mm .019 pin",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "3015",
+          "desc": "30mm .015 pin",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "TKIT",
+          "desc": "Tube kit",
+          "qty": 2,
+          "check": false
+        },
+        {
+          "part": "4533",
+          "desc": "Mod King 33\" stabilizer",
+          "qty": 2,
+          "check": false
+        }
+      ],
+      "unmatched": [
+        "Amount Received: $1,116.30",
+        "Balance Due: $0.00"
+      ]
     }
   ],
-  "updated": "2026-12-31T16:36:14"
+  "updated": "2027-01-01T07:36:44"
 }
