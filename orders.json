@@ -8274,7 +8274,33 @@
         "Amount Received: $1,116.30",
         "Balance Due: $0.00"
       ]
+    },
+    {
+      "invoice": "1360408",
+      "customer": "Connor Sears",
+      "date": "01/01/2027",
+      "added": "2027-01-01T11:30:31",
+      "source": "1360408.pdf",
+      "items": [
+        {
+          "part": "2011",
+          "desc": "Schlite adapter bushing 3/8-32",
+          "qty": 1,
+          "check": false
+        },
+        {
+          "part": "2005BLUE",
+          "desc": "Schlite replacement LED lead - blue",
+          "qty": 1,
+          "check": false
+        }
+      ],
+      "unmatched": [
+        "Shipping: $13.95",
+        "Amount Received: $43.85",
+        "Balance Due: $0.00"
+      ]
     }
   ],
-  "updated": "2027-01-01T07:36:44"
+  "updated": "2027-01-01T11:30:31"
 }
